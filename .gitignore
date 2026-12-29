@@ -39,3 +39,7 @@ tools/reset-settings.ps1
 # Optional: ignore sanitized OpenAPI artifacts if regenerated
 # api-openapi.sanitized.json
 .claude/
+
+out/
+d2c-win7.zip
+d2c-win7.tar.gz
